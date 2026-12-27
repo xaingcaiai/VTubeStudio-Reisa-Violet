@@ -1,35 +1,44 @@
-# Reisa 与 Violet
+# 玲纱与阿芙
 
-两款可导入 VTube Studio 的 Live2D 半身模型。当前版本为 **Reisa v3** 和 **Violet v4**。
+两款可导入 VTube Studio 的 Live2D 半身模型。当前版本为 **玲纱 v3.1** 和 **阿芙 v5**。
 
-**[下载双模型安装包](latest/Reisa-v3_Violet-v4_VTubeStudio.zip)** · [查看历史版本](archive) · [核对文件校验值](SHA256SUMS.txt)
+**[下载双模型安装包](latest/LingSha-v3.1_AFu-v5_VTubeStudio.zip)** · [查看历史版本](archive) · [核对 SHA-256 校验值](SHA256SUMS.txt)
 
-| 角色 | 安装包 | 分层素材 | 演示视频 |
+在 GitHub 打开安装包或视频后，点击文件右上角的下载按钮即可保存。
+
+| 角色 | VTube Studio | 分层素材 | 视频预览 |
 | --- | --- | --- | --- |
-| Reisa v3 | [VTube Studio](latest/Reisa/Reisa-VTubeStudio-v3.zip) | [PSD](latest/Reisa/Reisa-Art-v3.zip) | [半身预览](latest/Reisa/Reisa-Live2D-v3.mp4) |
-| Violet v4 | [VTube Studio](latest/Violet/Violet-VTubeStudio-v4.zip) | [PSD](latest/Violet/Violet-Art-v4.zip) | [半身预览](latest/Violet/Violet-Live2D-v4.mp4) · [眼镜和金链近景](latest/Violet/Violet-Chain-v4.mp4) |
+| 玲纱 v3.1 | [安装包](latest/LingSha/LingSha-VTubeStudio-v3.1.zip) | [PSD](latest/LingSha/LingSha-Art-v3.zip) | [半身演示](latest/LingSha/LingSha-Live2D-v3.mp4) |
+| 阿芙 v5 | [安装包](latest/AFu/AFu-VTubeStudio-v5.zip) | [PSD](latest/AFu/AFu-Art-v5.zip) | [半身演示](latest/AFu/AFu-Live2D-v5.mp4) · [吊坠近景](latest/AFu/AFu-Pendant-v5.mp4) |
 
 ## 安装与更新
 
-1. 在 VTube Studio 的模型菜单打开模型文件夹。如果安装过旧版，先退出软件，将原来的 Reisa 或 Violet 文件夹移出 Live2DModels 并备份自定义设置。
-2. 解压双模型安装包，将 Reisa 和 Violet 两个文件夹直接放进 Live2DModels。单款安装包只需复制对应的文件夹。
-3. 确认文件路径为 `Live2DModels/Reisa/Reisa.vtube.json` 和 `Live2DModels/Violet/Violet.vtube.json`。启动软件，选择模型并校准面捕。
+1. 从 VTube Studio 模型菜单打开模型文件夹。更新前先退出软件，把旧的 `Reisa` 或 `Violet` 文件夹移出 `Live2DModels`，保留自定义设置的备份。
+2. 解压安装包，将所需的模型文件夹直接放进 `Live2DModels`。两款模型沿用原来的文件夹名和模型 ID。
+3. 重新打开软件，选择玲纱或阿芙，校准面捕并开启物理效果。
 
-F1 脸红 · F2 星星眼 · F3 泪汪汪 · F4 阴沉 · F5 生气 · F6 清除表情。更多设置见安装包内的使用说明。
+| 显示名 | 模型配置路径 |
+| --- | --- |
+| 玲纱 | `Live2DModels/Reisa/Reisa.vtube.json` |
+| 阿芙 | `Live2DModels/Violet/Violet.vtube.json` |
 
-## 版本说明
+F1 脸红 · F2 星星眼 · F3 泪汪汪 · F4 阴沉 · F5 生气 · F6 清除表情。详细用法见安装包里的使用说明。
 
-- **Reisa v3** 保留缩短后的颈部比例，修补刘海、侧发和双马尾轮廓，调整发梢的物理摆动。
-- **Violet v4** 修正刘海和单片眼镜的遮挡关系，整理两侧卷发，统一肩章与链扣。表情、白色立领和面捕设置沿用 v3。
+## 本次更新
 
-两款都已通过 Cubism Core 5.1.0 加载和姿势测试。视频使用模拟追踪参数，尚未进行 VTube Studio 摄像头和麦克风实测。
+- **玲纱 v3.1** 更新模型显示名和安装说明。模型、面捕设置、PSD 与半身演示沿用 v3。
+- **阿芙 v5** 更新模型显示名，补齐胸前的吊绳和衣襟。绳头收进白色领口，紫色宝石和银色羽坠随动作轻摆。保留原来的发型、镜链、领针和表情。
 
-[查看 Violet 高清立绘](latest/Violet/Violet-v4.png)
+[阿芙高清立绘](latest/AFu/AFu-v5.png) · [新版吊坠细节](latest/AFu/AFu-Pendant-v5.png)
 
-![Violet v3 与 v4 的刘海、镜架和肩章对比](latest/Violet/Violet-Details-v4.jpg)
+下图左侧为阿芙 v4，右侧为 v5。
 
-## 历史文件
+![阿芙胸前吊坠修改前后对比](latest/AFu/AFu-Pendant-v4-v5.png)
 
-[Reisa](archive/Reisa) · [Violet](archive/Violet) · [旧合集](archive/bundles) · [两款发型调整对比](archive/comparisons/Hair-Comparison.jpg)
+两款模型均通过 Cubism Core 5.1.0 加载和姿势测试。阿芙 v5 另做了吊坠连接检查，覆盖 64 组极限姿势和 240 帧连续动作。视频由模拟追踪参数驱动，尚未在 VTube Studio 实测摄像头、麦克风与快捷键。
 
-未标版本号的早期交付文件按 v1 归档。旧合集内为 Reisa v3 和 Violet v2。
+## 历史版本
+
+[玲纱 v1 至 v3](archive/Reisa) · [阿芙 v1 至 v4](archive/Violet) · [旧版双模型安装包](archive/bundles) · [发型调整对比](archive/comparisons/Hair-Comparison.jpg)
+
+历史文件保留原名。Reisa 对应玲纱，Violet 对应阿芙。未标版本号的早期交付文件按 v1 归档。
