@@ -1,44 +1,51 @@
 # 玲纱与阿芙
 
-VTube Studio 半身模型　·　**[下载双模型安装包](latest/LingSha-v3.1_AFu-v5_VTubeStudio.zip)**　·　[历史版本](archive)　·　[文件校验](SHA256SUMS.txt)
+VTube Studio 半身模型　·　**[下载双模型安装包](latest/LingSha-v3.3_AFu-v6.2_VTubeStudio.zip)**　·　[原跟随版](latest/LingSha-v3.3_AFu-v6.2_Classic_VTubeStudio.zip)　·　[历史版本](archive)　·　[文件校验](SHA256SUMS.txt)
 
 <table>
-<tr><th width="50%">玲纱 v3.1</th><th width="50%">阿芙 v5</th></tr>
+<tr><th width="50%">玲纱 v3.3</th><th width="50%">阿芙 v6.2</th></tr>
 <tr><td valign="top">
 
-https://github.com/user-attachments/assets/c95f8ee1-b0d0-4dbb-8575-a98cd8ee72b9
+https://github.com/user-attachments/assets/d3e7160c-d852-47dc-96b4-e8e29befb936
 
-[单独安装](latest/LingSha/LingSha-VTubeStudio-v3.1.zip) · [分层 PSD](latest/LingSha/LingSha-Art-v3.zip) · [原片](latest/LingSha/LingSha-Live2D-v3.mp4)
+[单独安装](latest/LingSha/LingSha-VTubeStudio-v3.3.zip) · [分层 PSD](latest/LingSha/LingSha-Art-v3.3.zip) · [立绘](latest/LingSha/LingSha-v3.3.png) · [原片](latest/LingSha/LingSha-Live2D-v3.3.mp4)
 
 </td><td valign="top">
 
-https://github.com/user-attachments/assets/56d45060-f12d-4345-a374-26766860f673
+https://github.com/user-attachments/assets/78a2de98-cd78-4dff-960c-c12f05196382
 
-[单独安装](latest/AFu/AFu-VTubeStudio-v5.zip) · [分层 PSD](latest/AFu/AFu-Art-v5.zip) · [原片](latest/AFu/AFu-Live2D-v5.mp4)
+[单独安装](latest/AFu/AFu-VTubeStudio-v6.2.zip) · [分层 PSD](latest/AFu/AFu-Art-v6.2.zip) · [立绘](latest/AFu/AFu-v6.2.png) · [原片](latest/AFu/AFu-Live2D-v6.2.mp4)
 
 </td></tr>
 </table>
+
+默认双模型包和单人包都采用**轻跟随**，转头、点头时上身会稍微跟着摆动。想保留旧版的身体跟随幅度，可以下载**原跟随版**。两个版本共用模型 ID，同一角色只需安装一种。
 
 ## 阿芙的吊坠
 
 <table>
-<tr><th width="50%">摆动近景</th><th width="50%">细节对比 · 左侧 v4，右侧 v5</th></tr>
+<tr><th width="50%">摆动近景</th><th width="50%">吊绳和羽坠细节</th></tr>
 <tr><td valign="top">
 
-https://github.com/user-attachments/assets/40b14690-43dc-48fe-9c38-0d786b4c8545
+https://github.com/user-attachments/assets/ae82f541-fb3a-4b80-8a89-a9a32ab94876
 
-[查看近景原片](latest/AFu/AFu-Pendant-v5.mp4)
+[查看近景原片](latest/AFu/AFu-Pendant-v6.2.mp4)
 
 </td><td valign="middle">
 
-[![阿芙吊绳和银色羽坠的修改前后对比](latest/AFu/AFu-Pendant-v4-v5.png)](latest/AFu/AFu-Pendant-v4-v5.png)
+[![阿芙的吊绳从领口两侧穿出，在羽坠上方汇入金环](latest/AFu/AFu-Pendant-v6.2.png)](latest/AFu/AFu-Pendant-v6.2.png)
 
-吊绳从白色领口两侧穿出，汇入金环。转身时，银色羽坠会跟着轻摆。
-
-[高清立绘](latest/AFu/AFu-v5.png) · [吊坠大图](latest/AFu/AFu-Pendant-v5.png)
+[查看细节大图](latest/AFu/AFu-Pendant-v6.2.png)
 
 </td></tr>
 </table>
+
+## 本次更新
+
+- **阿芙 v6.2** 补齐两侧衣袖和上衣之间的披风内衬，修复摆动时露出的两处透明缺口。半身演示和吊坠特写都重新取景，衣服延伸到画面下沿。头发调为柔粉色，去掉鼻梁上的两道金线，保留单片眼镜、肩侧镜链和可动羽坠。
+- **玲纱 v3.3** 略微缩短露在水手领上方的脖颈，保留原来的五官与发型。
+
+演示使用 Cubism Core 5.1.0 和模拟面捕输入。玲纱检查了 290 组姿势，阿芙检查了 450 组姿势。阿芙的半身演示与吊坠特写各检查了 240 帧的底边。本版尚未用真人摄像头在 VTube Studio 中复测。
 
 ## 安装与更新
 
@@ -53,15 +60,10 @@ https://github.com/user-attachments/assets/40b14690-43dc-48fe-9c38-0d786b4c8545
 
 F1 脸红 · F2 星星眼 · F3 泪汪汪 · F4 阴沉 · F5 生气 · F6 清除表情。详细用法见安装包里的使用说明。
 
-## 本次更新
-
-- **玲纱 v3.1** 更新模型显示名和安装说明。模型、面捕设置、PSD 与半身演示沿用 v3。
-- **阿芙 v5** 更新模型显示名，补齐胸前的吊绳和衣襟。绳头收进白色领口，紫色宝石和银色羽坠随动作轻摆。保留原来的发型、镜链、领针和表情。
-
-两款模型均通过 Cubism Core 5.1.0 加载和姿势测试。阿芙 v5 另做了吊坠连接检查，覆盖 64 组极限姿势和 240 帧连续动作。视频由模拟追踪参数驱动，尚未在 VTube Studio 实测摄像头、麦克风与快捷键。
+直播时可以让衣服下沿稍微超出画面，给人物上下移动留出空间。
 
 ## 历史版本
 
-[玲纱 v1 至 v3](archive/Reisa) · [阿芙 v1 至 v4](archive/Violet) · [旧版双模型安装包](archive/bundles) · [发型调整对比](archive/comparisons/Hair-Comparison.jpg)
+[玲纱 v1 至 v3.1](archive/Reisa) · [阿芙 v1 至 v5](archive/Violet) · [旧版双模型安装包](archive/bundles) · [发型调整对比](archive/comparisons/Hair-Comparison.jpg)
 
 历史文件保留原名。Reisa 对应玲纱，Violet 对应阿芙。未标版本号的早期交付文件按 v1 归档。
