@@ -8,15 +8,18 @@
 
 两款 **VTube Studio 全身模型**。拉远镜头可以看到完整站姿，切回半身构图也能直播。转头、侧倾和点头时，肩膀带动腰胯，衣摆轻轻跟随，双脚保持稳定。
 
-## 选择角色
+## 单人下载
 
-| 玲纱　v3.5 | 阿芙　v6.4 |
-| :---: | :---: |
-| <a href="https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/#lingsha"><img width="248" src="docs/media/lingsha.webp" alt="玲纱全身立绘，星形发夹、百褶裙与高帮鞋"></a> | <a href="https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/#afu"><img width="248" src="docs/media/afu.webp" alt="阿芙全身立绘，羽饰软帽、单片眼镜与紫色披风"></a> |
-| 星形光环、双马尾与百褶裙 | 单片眼镜、肩侧金链与可动羽坠 |
-| [下载玲纱 · 5.6 MB](https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/download/full-v3.5-v6.4/LingSha-v3.5_FullBody.zip) | [下载阿芙 · 12.2 MB](https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/download/full-v3.5-v6.4/AFu-v6.4_FullBody.zip) |
-
-[双人全身大图](docs/media/full-body.png) ・ [所有下载与校验值](https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/tag/full-v3.5-v6.4)
+<p align="center">
+  <a href="https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/#lingsha"><img src="docs/media/lingsha-gallery.jpg" width="49%" alt="玲纱 v3.5 全身立绘，星形光环、双马尾与百褶裙"></a>
+  <a href="https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/#afu"><img src="docs/media/afu-gallery.jpg" width="49%" alt="阿芙 v6.4 全身立绘，单片眼镜、肩侧金链与可动羽坠"></a>
+</p>
+<p align="center">
+  <b><a href="https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/download/full-v3.5-v6.4/LingSha-v3.5_FullBody.zip">下载玲纱 · 5.6 MB</a></b>　 ✦　 <b><a href="https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/download/full-v3.5-v6.4/AFu-v6.4_FullBody.zip">下载阿芙 · 12.2 MB</a></b>
+</p>
+<p align="center">
+  <a href="docs/media/full-body.png">双人全身大图</a>　·　<a href="https://github.com/xaingcaiai/VTubeStudio-Reisa-Violet/releases/tag/full-v3.5-v6.4">所有下载与校验值</a>
+</p>
 
 ## 安装与更新
 
