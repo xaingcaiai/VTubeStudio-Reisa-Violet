@@ -8,6 +8,14 @@
 
 两款 **VTube Studio 全身模型**。拉远镜头可以看到完整站姿，切回半身构图也能直播。转头、侧倾和点头时，肩膀带动腰胯，衣摆轻轻跟随，双脚保持稳定。
 
+## 上半身预览
+
+https://github.com/user-attachments/assets/ddfc9432-2011-4328-a231-4c774446f85e
+
+玲纱 v3.5 和阿芙 v6.4 并排演示转头、眨眼、口型与腰部跟随。使用模拟面捕输入，时长 8 秒，无声。
+
+[在展示页播放](https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/#preview) · [下载预览原片](https://xaingcaiai.github.io/VTubeStudio-Reisa-Violet/media/upper-body.mp4)
+
 ## 单人下载
 
 <p align="center">

@@ -113,3 +113,12 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){nav,.git{font-size:13px}nav{gap:11px}nav>a.git .icon{display:none}.bio{padding:12px 9px 12px 0}.bio p{font-size:13px}.bio .btn{padding-inline:10px}.brand img{width:26px}.intro p{font-size:14px}footer .brand img{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.watch{display:inline-flex;align-items:center;gap:.26em;color:var(--gold)}
+.watch .icon{width:1em}
+.preview{padding:clamp(32px,4.3vw,80px) 0 clamp(24px,2vw,40px)}
+.preview video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#101320;border-radius:18px;outline:1px solid var(--line)}
+.preview video:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.preview p{color:var(--fog);margin-top:16px;font-size:15px;text-align:center}
+@media(max-width:850px){nav>a[href="#models"]{display:none}}
+@media(max-width:580px){nav .git{display:none}.preview video{border-radius:10px}.preview{padding-top:56px}.preview p{font-size:14px;text-align:left}.watch{gap:2px}}

@@ -26,3 +26,15 @@ function openSection() {
 document.querySelector('.upgrade').addEventListener('click', () => { update.open = true; });
 window.addEventListener('hashchange', openSection);
 openSection();
+
+const preview = document.querySelector('#preview video');
+document.querySelector('.watch').addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  preview.play().catch(() => { /* The native controls remain available. */ });
+});
+if ('IntersectionObserver' in window) {
+  const visibility = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting && !document.pictureInPictureElement && !document.fullscreenElement) preview.pause();
+  });
+  visibility.observe(preview);
+}
